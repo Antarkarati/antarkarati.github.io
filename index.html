@@ -1,153 +1,187 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Antar Karati - Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antar Karati - Personal Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 5px solid #38bdf8;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+            transition: 0.3s ease-in-out;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+        }
+
+        .custom-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.3s ease;
+        }
+
+        .custom-card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-5px);
+        }
+
+        .skill-badge {
+            background-color: #334155;
+            color: #38bdf8;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 6px;
+            display: inline-block;
+            margin: 5px;
+            transition: 0.3s;
+        }
+
+        .skill-badge:hover {
+            background-color: #38bdf8;
+            color: #0f172a;
+        }
+
+        .education-list li {
+            border-left: 3px solid #38bdf8;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            list-style: none;
+        }
+
+        footer {
+            background-color: #0b1329;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+
+        .social-link {
+            color: #94a3b8;
+            font-size: 24px;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            color: #38bdf8;
+        }
+    </style>
 </head>
 
-<body bgcolor="#0f172a" text="white" link="#38bdf8">
+<body>
 
-    <center>
+    <header class="py-5 text-center">
+        <div class="container">
+            <img src="antar.jpg" class="rounded-circle profile-img mb-4" alt="Antar Karati">
+            <h1 class="display-5 fw-bold" style="color: #38bdf8;">Antar Karati</h1>
+            <p class="lead text-secondary">CSE Student | Competitive Programmer | Aspiring Software Engineer</p>
+            <a href="#contact" class="btn btn-outline-info mt-3 px-4">Contact Me</a>
+        </div>
+    </header>
 
-        <img src="antar.jpg"
-            width="180"
-            height="180"
-            style="border-radius: 50%; border: 4px solid #38bdf8;">
+    <main class="container my-4">
 
-        <h1 style="color:#38bdf8;">
-            Antar Karati
-        </h1>
+        <section class="mb-5">
+            <h2 class="h3 mb-4" style="color: #38bdf8;"><i class="fas fa-user-circle me-2"></i>About Me</h2>
+            <div class="custom-card">
+                <p class="lead">Hello! My name is <strong>Antar Karati</strong>. I am a Computer Science and Engineering student at University of Rajshahi.</p>
+                <p>I love programming, problem solving, and learning new technologies. My goal is to become a skilled software engineer and work at top tech companies. I spend my time practicing data structures and algorithms to improve my analytical skills.</p>
+            </div>
+        </section>
 
-        <h3 style="color:#cbd5e1;">
-            CSE Student | Competitive Programmer | Aspiring Software Engineer
-        </h3>
+        <section class="row g-4 mb-5">
+            <div class="col-md-6">
+                <div class="custom-card h-100">
+                    <h3 class="h5 mb-3" style="color: #38bdf8;"><i class="fas fa-info-circle me-2"></i>Personal Information</h3>
+                    <table class="table table-borderless text-white m-0">
+                        <tr>
+                            <td class="ps-0 text-secondary">Full Name:</td>
+                            <td>Antar Karati</td>
+                        </tr>
+                        <tr>
+                            <td class="ps-0 text-secondary">Department:</td>
+                            <td>Computer Science & Engineering</td>
+                        </tr>
+                        <tr>
+                            <td class="ps-0 text-secondary">Nationality:</td>
+                            <td>Bangladeshi</td>
+                        </tr>
+                        <tr>
+                            <td class="ps-0 text-secondary">Languages:</td>
+                            <td>Bangla, English</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="custom-card h-100">
+                    <h3 class="h5 mb-3" style="color: #38bdf8;"><i class="fas fa-bullseye me-2"></i>My Goals</h3>
+                    <p>I want to become a professional software engineer, improve my programming skills, and contribute to the technology industry by developing useful applications.</p>
+                </div>
+            </div>
+        </section>
 
-        <hr width="70%" color="#38bdf8">
+        <section class="mb-5">
+            <h2 class="h3 mb-4" style="color: #38bdf8;"><i class="fas fa-laptop-code me-2"></i>Skills</h2>
+            <div class="custom-card">
+                <div class="skill-badge">HTML</div>
+                <div class="skill-badge">C Programming</div>
+                <div class="skill-badge">C++</div>
+                <div class="skill-badge">Java</div>
+                <div class="skill-badge">Problem Solving</div>
+                <div class="skill-badge">Git & GitHub</div>
+            </div>
+        </section>
 
-    </center>
+        <section class="mb-5">
+            <h2 class="h3 mb-4" style="color: #38bdf8;"><i class="fas fa-graduation-cap me-2"></i>Education</h2>
+            <div class="custom-card">
+                <ul class="education-list p-0 m-0">
+                    <li>
+                        <h5>B.Sc. in Computer Science & Engineering</h5>
+                        <p class="text-secondary mb-0">University of Rajshahi (Currently Studying)</p>
+                    </li>
+                    <li>
+                        <h5>Higher Secondary Certificate (HSC)</h5>
+                        <p class="text-secondary mb-0">Science Background</p>
+                    </li>
+                    <li>
+                        <h5>Secondary School Certificate (SSC)</h5>
+                        <p class="text-secondary mb-0">Science Background</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-    <h2 style="color:#38bdf8;">About Me</h2>
+    </main>
 
-    <p>
-        Hello! My name is Antar Karati.
-        I am a Computer Science and Engineering student.
-        I love programming, problem solving, and learning new technologies.
-        My goal is to become a skilled software engineer and work at top tech companies.
-    </p>
-
-    <hr color="#334155">
-
-    <h2 style="color:#38bdf8;">Personal Information</h2>
-
-    <table border="1" cellpadding="10" cellspacing="0"
-        style="border-color:#38bdf8; background-color:#1e293b;">
-
-        <tr>
-            <td><b>Full Name</b></td>
-            <td>Antar Karati</td>
-        </tr>
-
-        <tr>
-            <td><b>Department</b></td>
-            <td>Computer Science and Engineering</td>
-        </tr>
-
-        <tr>
-            <td><b>Nationality</b></td>
-            <td>Bangladeshi</td>
-        </tr>
-
-        <tr>
-            <td><b>Language</b></td>
-            <td>Bangla, English</td>
-        </tr>
-
-    </table>
-
-    <hr color="#334155">
-
-    <h2 style="color:#38bdf8;">Skills</h2>
-
-    <ul style="line-height:2;">
-
-        <li>HTML</li>
-        <li>C Programming</li>
-        <li>C++</li>
-        <li>Java</li>
-        <li>Problem Solving</li>
-        <li>Git & GitHub</li>
-
-    </ul>
-
-    <hr color="#334155">
-
-    <h2 style="color:#38bdf8;">Education</h2>
-
-    <ol style="line-height:2;">
-
-        <li>
-            <b>B.Sc. in Computer Science & Engineering</b><br>
-            Currently studying at University of Rajshahi.
-        </li>
-
-        <li>
-            <b>Higher Secondary Certificate (HSC)</b>
-        </li>
-
-        <li>
-            <b>Secondary School Certificate (SSC)</b>
-        </li>
-
-    </ol>
-
-    <hr color="#334155">
-
-    <h2 style="color:#38bdf8;">My Goals</h2>
-
-    <p>
-        I want to become a professional software engineer,
-        improve my programming skills,
-        and contribute to the technology industry.
-    </p>
-
-    <hr color="#334155">
-
-    <h2 style="color:#38bdf8;">Contact</h2>
-
-    <ul style="line-height:2;">
-
-        <li>
-            GitHub:
-            <a href="https://github.com/antarkarati">
-                github.com/antarkarati
-            </a>
-        </li>
-
-        <li>
-            Facebook:
-            <a href="https://www.facebook.com/antar.karati.2024">
-                Facebook Profile
-            </a>
-        </li>
-
-        <li>
-            Email:
-            antarkarati@example.com
-        </li>
-
-    </ul>
-
-    <hr color="#38bdf8">
-
-    <center>
-
-        <p>
-            <small>
-                © 2026 Antar Karati | All Rights Reserved
-            </small>
-        </p>
-
-    </center>
+    <footer id="contact" class="text-center">
+        <div class="container">
+            <h3 class="h4 mb-3">Connect With Me</h3>
+            <div class="mb-4">
+                <a href="mailto:antarkarati@example.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/antarkarati" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.facebook.com/antar.karati.2024" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
+            </div>
+            <p class="text-secondary small mb-0">&copy; 2026 Antar Karati | All Rights Reserved</p>
+        </div>
+    </footer>
 
 </body>
 
